@@ -1,11 +1,11 @@
 {
   "v": 2,
-  "week": "2026-W48",
+  "week": "2026-W49",
   "picks": [
     {
       "name": "Black Clover Season 2",
       "score": 88,
-      "fans": 113838,
+      "fans": 115451,
       "reviews": 0,
       "genres": [
         "Action",
@@ -13,7 +13,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "ep": "episode 8 out",
+      "ep": "episode 9 out",
       "url": "https://anilist.co/anime/195604",
       "studio": "Studio Pierrot",
       "tags": [
@@ -26,7 +26,7 @@
     {
       "name": "ONE PIECE",
       "score": 87,
-      "fans": 772769,
+      "fans": 773789,
       "reviews": 500,
       "genres": [
         "Action",
@@ -48,7 +48,7 @@
     {
       "name": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
       "score": 86,
-      "fans": 53900,
+      "fans": 54801,
       "reviews": 0,
       "genres": [
         "Action",
@@ -57,13 +57,13 @@
         "Mystery",
         "Supernatural"
       ],
-      "ep": "episode 9 out of 11",
+      "ep": "episode 10 out of 11",
       "url": "https://anilist.co/anime/210482",
       "studio": "david production",
       "tags": [
-        "Desert",
         "Cowboys",
-        "Super Power"
+        "Super Power",
+        "Desert"
       ],
       "next": "new ep every Friday · 1:30 PM IST"
     }
