@@ -1,19 +1,17 @@
 {
   "v": 2,
-  "week": "2026-W49",
+  "week": "2026-W50",
   "picks": [
     {
       "name": "Black Clover Season 2",
       "score": 88,
-      "fans": 115451,
+      "fans": 117604,
       "reviews": 0,
       "genres": [
         "Action",
-        "Adventure",
-        "Comedy",
         "Fantasy"
       ],
-      "ep": "episode 9 out",
+      "ep": "episode 10 out",
       "url": "https://anilist.co/anime/195604",
       "studio": "Studio Pierrot",
       "tags": [
@@ -26,7 +24,7 @@
     {
       "name": "ONE PIECE",
       "score": 87,
-      "fans": 773789,
+      "fans": 775663,
       "reviews": 500,
       "genres": [
         "Action",
@@ -46,26 +44,23 @@
       "next": "new ep every Sunday · 7:46 PM IST"
     },
     {
-      "name": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "score": 86,
-      "fans": 54801,
+      "name": "The Apothecary Diaries Season 3",
+      "score": 85,
+      "fans": 120851,
       "reviews": 0,
       "genres": [
-        "Action",
-        "Adventure",
         "Drama",
-        "Mystery",
-        "Supernatural"
+        "Mystery"
       ],
-      "ep": "episode 10 out of 11",
-      "url": "https://anilist.co/anime/210482",
-      "studio": "david production",
+      "ep": "episode 10 out of 12",
+      "url": "https://anilist.co/anime/195516",
+      "studio": "OLM",
       "tags": [
-        "Cowboys",
-        "Super Power",
-        "Desert"
+        "Medicine",
+        "Female Protagonist",
+        "Politics"
       ],
-      "next": "new ep every Friday · 1:30 PM IST"
+      "next": "new ep every Friday · 7:30 PM IST"
     }
   ]
 }
