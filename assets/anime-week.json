@@ -1,17 +1,17 @@
 {
   "v": 2,
-  "week": "2026-W50",
+  "week": "2026-W51",
   "picks": [
     {
       "name": "Black Clover Season 2",
       "score": 88,
-      "fans": 117604,
+      "fans": 120281,
       "reviews": 0,
       "genres": [
         "Action",
         "Fantasy"
       ],
-      "ep": "episode 10 out",
+      "ep": "episode 11 out",
       "url": "https://anilist.co/anime/195604",
       "studio": "Studio Pierrot",
       "tags": [
@@ -24,7 +24,7 @@
     {
       "name": "ONE PIECE",
       "score": 87,
-      "fans": 775663,
+      "fans": 777652,
       "reviews": 500,
       "genres": [
         "Action",
@@ -46,19 +46,19 @@
     {
       "name": "The Apothecary Diaries Season 3",
       "score": 85,
-      "fans": 120851,
+      "fans": 123635,
       "reviews": 0,
       "genres": [
         "Drama",
         "Mystery"
       ],
-      "ep": "episode 10 out of 12",
+      "ep": "episode 11 out of 12",
       "url": "https://anilist.co/anime/195516",
       "studio": "OLM",
       "tags": [
         "Medicine",
         "Female Protagonist",
-        "Politics"
+        "Work"
       ],
       "next": "new ep every Friday · 7:30 PM IST"
     }
