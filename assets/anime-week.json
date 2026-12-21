@@ -1,17 +1,17 @@
 {
   "v": 2,
-  "week": "2026-W51",
+  "week": "2026-W52",
   "picks": [
     {
       "name": "Black Clover Season 2",
       "score": 88,
-      "fans": 120281,
+      "fans": 122092,
       "reviews": 0,
       "genres": [
         "Action",
         "Fantasy"
       ],
-      "ep": "episode 11 out",
+      "ep": "episode 12 out of 13",
       "url": "https://anilist.co/anime/195604",
       "studio": "Studio Pierrot",
       "tags": [
@@ -24,7 +24,7 @@
     {
       "name": "ONE PIECE",
       "score": 87,
-      "fans": 777652,
+      "fans": 779001,
       "reviews": 500,
       "genres": [
         "Action",
@@ -44,23 +44,25 @@
       "next": "new ep every Sunday · 7:46 PM IST"
     },
     {
-      "name": "The Apothecary Diaries Season 3",
-      "score": 85,
-      "fans": 123635,
+      "name": "The Ramparts of Ice Season 2",
+      "score": 84,
+      "fans": 47666,
       "reviews": 0,
       "genres": [
+        "Comedy",
         "Drama",
-        "Mystery"
+        "Romance",
+        "Slice of Life"
       ],
-      "ep": "episode 11 out of 12",
-      "url": "https://anilist.co/anime/195516",
-      "studio": "OLM",
+      "ep": "episode 12 out of 13",
+      "url": "https://anilist.co/anime/213805",
+      "studio": "Studio KAI",
       "tags": [
-        "Medicine",
-        "Female Protagonist",
-        "Work"
+        "School",
+        "Shoujo",
+        "Coming of Age"
       ],
-      "next": "new ep every Friday · 7:30 PM IST"
+      "next": "new ep every Thursday · 8:26 PM IST"
     }
   ]
 }
