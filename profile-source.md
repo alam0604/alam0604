@@ -169,6 +169,10 @@ but i still enjoy doing it ✧ <b>Accepted</b> just hits different after 6 Wrong
 <img src="assets/meow-run.svg" width="100%" alt="A little pixel cat running and jumping over cacti"/>
 </div>
 
+<div align="center">
+<img src="assets/null-invaders.svg" width="100%" alt="Null Invaders: a self-playing arcade game where a pixel cat clears nulls, duplicates, tiny files, schema drift and data skew out of a pipeline"/>
+</div>
+
 
 ## read this...
 
