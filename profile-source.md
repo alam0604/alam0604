@@ -135,7 +135,7 @@ but i still enjoy doing it ✧ <b>Accepted</b> just hits different after 6 Wrong
 
 <div align="center">
 
-<img src="assets/songs-banner.svg" width="100%" alt="Alam's mixtape: 20 tracks, zero skips, all on repeat"/>
+<img src="assets/songs-hearts.svg" width="100%" alt="Alam's mixtape: 20 tracks, zero skips, all on repeat"/>
 <br/><br/>
 
 <a href="https://www.youtube.com/embed/jB0-Ytbtcns?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/jB0-Ytbtcns/mqdefault.jpg" width="18.5%" alt="Play song 1: first minute on YouTube"/></a>
