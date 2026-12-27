@@ -135,36 +135,41 @@ but i still enjoy doing it ✧ <b>Accepted</b> just hits different after 6 Wrong
 
 <div align="center">
 
-<img src="assets/fav-songs.svg" width="360" alt="current fav songs"/>
+<img src="assets/songs-mixtape.svg" width="100%" alt="Alam's mixtape: 20 tracks, zero skips, all on repeat"/>
 <br/><br/>
-
-<a href="https://www.youtube.com/embed/jB0-Ytbtcns?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/jB0-Ytbtcns/mqdefault.jpg" width="110" alt="Play song 1: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/qbvAmlKhWQQ?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/qbvAmlKhWQQ/mqdefault.jpg" width="110" alt="Play song 2: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/5uEUPOCNazY?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/5uEUPOCNazY/mqdefault.jpg" width="110" alt="Play song 3: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/S7tSIv34DRk?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/S7tSIv34DRk/mqdefault.jpg" width="110" alt="Play song 4: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/vReY9vhye6Y?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/vReY9vhye6Y/mqdefault.jpg" width="110" alt="Play song 5: first minute on YouTube"/></a>
-<br/>
-<a href="https://www.youtube.com/embed/KDe7tK1i6nA?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/KDe7tK1i6nA/mqdefault.jpg" width="110" alt="Play song 6: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/rBiblCpTw7s?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/rBiblCpTw7s/mqdefault.jpg" width="110" alt="Play song 7: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/gWkfwmCLvcc?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/gWkfwmCLvcc/mqdefault.jpg" width="110" alt="Play song 8: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/oQGLJCAKMlU?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/oQGLJCAKMlU/mqdefault.jpg" width="110" alt="Play song 9: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/oQEGi_8PTMs?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/oQEGi_8PTMs/mqdefault.jpg" width="110" alt="Play song 10: first minute on YouTube"/></a>
-<br/>
-<a href="https://www.youtube.com/embed/OsfdfTDX49s?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/OsfdfTDX49s/mqdefault.jpg" width="110" alt="Play song 11: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/bHikyYyosSg?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/bHikyYyosSg/mqdefault.jpg" width="110" alt="Play song 12: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/niM3_bVMosI?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/niM3_bVMosI/mqdefault.jpg" width="110" alt="Play song 13: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/OMPHhaJFPQo?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/OMPHhaJFPQo/mqdefault.jpg" width="110" alt="Play song 14: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/9sjpsk2jJCU?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/9sjpsk2jJCU/mqdefault.jpg" width="110" alt="Play song 15: first minute on YouTube"/></a>
-<br/>
-<a href="https://www.youtube.com/embed/Dymot6U9YZQ?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/Dymot6U9YZQ/mqdefault.jpg" width="110" alt="Play song 16: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/olq_M5SYkPM?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/olq_M5SYkPM/mqdefault.jpg" width="110" alt="Play song 17: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/iTZVuR26Aaw?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/iTZVuR26Aaw/mqdefault.jpg" width="110" alt="Play song 18: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/GXKkxppSMKc?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/GXKkxppSMKc/mqdefault.jpg" width="110" alt="Play song 19: first minute on YouTube"/></a>
-<a href="https://www.youtube.com/embed/yOKPfZyUa2g?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/yOKPfZyUa2g/mqdefault.jpg" width="110" alt="Play song 20: first minute on YouTube"/></a>
-
+<img src="assets/songs-side-a.svg" width="100%" alt="Side A: tracks 1 to 10"/>
 <br/>
 
-![tap a cover](https://img.shields.io/badge/%E2%96%B6%20tap%20a%20cover-first%2060s%20on%20YouTube-C9A7EB?style=for-the-badge&labelColor=9B7BC7)
+<a href="https://www.youtube.com/embed/jB0-Ytbtcns?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/jB0-Ytbtcns/mqdefault.jpg" width="18.5%" alt="Play song 1: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/qbvAmlKhWQQ?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/qbvAmlKhWQQ/mqdefault.jpg" width="18.5%" alt="Play song 2: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/5uEUPOCNazY?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/5uEUPOCNazY/mqdefault.jpg" width="18.5%" alt="Play song 3: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/S7tSIv34DRk?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/S7tSIv34DRk/mqdefault.jpg" width="18.5%" alt="Play song 4: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/vReY9vhye6Y?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/vReY9vhye6Y/mqdefault.jpg" width="18.5%" alt="Play song 5: first minute on YouTube"/></a>
+<br/>
+<a href="https://www.youtube.com/embed/KDe7tK1i6nA?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/KDe7tK1i6nA/mqdefault.jpg" width="18.5%" alt="Play song 6: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/rBiblCpTw7s?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/rBiblCpTw7s/mqdefault.jpg" width="18.5%" alt="Play song 7: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/gWkfwmCLvcc?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/gWkfwmCLvcc/mqdefault.jpg" width="18.5%" alt="Play song 8: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/oQGLJCAKMlU?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/oQGLJCAKMlU/mqdefault.jpg" width="18.5%" alt="Play song 9: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/oQEGi_8PTMs?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/oQEGi_8PTMs/mqdefault.jpg" width="18.5%" alt="Play song 10: first minute on YouTube"/></a>
+
+<br/>
+<img src="assets/songs-side-b.svg" width="100%" alt="Side B: tracks 11 to 20"/>
+<br/>
+
+<a href="https://www.youtube.com/embed/OsfdfTDX49s?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/OsfdfTDX49s/mqdefault.jpg" width="18.5%" alt="Play song 11: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/bHikyYyosSg?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/bHikyYyosSg/mqdefault.jpg" width="18.5%" alt="Play song 12: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/niM3_bVMosI?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/niM3_bVMosI/mqdefault.jpg" width="18.5%" alt="Play song 13: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/OMPHhaJFPQo?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/OMPHhaJFPQo/mqdefault.jpg" width="18.5%" alt="Play song 14: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/9sjpsk2jJCU?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/9sjpsk2jJCU/mqdefault.jpg" width="18.5%" alt="Play song 15: first minute on YouTube"/></a>
+<br/>
+<a href="https://www.youtube.com/embed/Dymot6U9YZQ?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/Dymot6U9YZQ/mqdefault.jpg" width="18.5%" alt="Play song 16: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/olq_M5SYkPM?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/olq_M5SYkPM/mqdefault.jpg" width="18.5%" alt="Play song 17: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/iTZVuR26Aaw?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/iTZVuR26Aaw/mqdefault.jpg" width="18.5%" alt="Play song 18: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/GXKkxppSMKc?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/GXKkxppSMKc/mqdefault.jpg" width="18.5%" alt="Play song 19: first minute on YouTube"/></a>
+<a href="https://www.youtube.com/embed/yOKPfZyUa2g?start=0&end=60&autoplay=1"><img src="https://img.youtube.com/vi/yOKPfZyUa2g/mqdefault.jpg" width="18.5%" alt="Play song 20: first minute on YouTube"/></a>
+
+<br/><br/>
+<img src="assets/songs-player.svg" width="100%" alt="Tap a cover to play its first 60 seconds on YouTube"/>
 
 </div>
 

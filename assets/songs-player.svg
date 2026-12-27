@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="76" viewBox="0 0 800 76" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Tap a cover to play its first 60 seconds on YouTube">
+<rect x="1" y="1" width="798" height="74" rx="18" fill="#f3e8ff" stroke="#dcc5f2" stroke-width="1.5"/>
+<g fill="#9b7bc7"><path d="M52 28 L38 38 L52 48Z"/><rect x="33" y="28" width="4" height="20" rx="1.500"/><circle cx="84" cy="38" r="20"/><path d="M116 28 L130 38 L116 48Z"/><rect x="131" y="28" width="4" height="20" rx="1.500"/></g><path d="M79 28.500 L93 38 L79 47.500Z" fill="#fff"/>
+<text x="164" y="32" font-size="16" font-weight="600" fill="#55406f">tap a cover to play the first 60s on YouTube</text>
+<text x="766" y="32" font-size="14" fill="#74529b" text-anchor="end">1:00</text>
+<rect x="164" y="47" width="602" height="6" rx="3" fill="#dfcaf5"/><rect x="164" y="47" width="210" height="6" rx="3" fill="#9b7bc7"><animate attributeName="width" values="0;602" dur="60s" repeatCount="indefinite"/></rect><circle cx="374" cy="50" r="7" fill="#74529b"><animate attributeName="cx" values="164;766" dur="60s" repeatCount="indefinite"/></circle>
+</svg>
