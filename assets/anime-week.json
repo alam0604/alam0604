@@ -1,30 +1,11 @@
 {
-  "v": 2,
+  "v": 3,
   "week": "2026-W52",
   "picks": [
     {
-      "name": "Black Clover Season 2",
-      "score": 88,
-      "fans": 122092,
-      "reviews": 0,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "ep": "episode 12 out of 13",
-      "url": "https://anilist.co/anime/195604",
-      "studio": "Studio Pierrot",
-      "tags": [
-        "Magic",
-        "Male Protagonist",
-        "Shounen"
-      ],
-      "next": "new ep every Saturday · 7:30 PM IST"
-    },
-    {
       "name": "ONE PIECE",
       "score": 87,
-      "fans": 779001,
+      "fans": 780356,
       "reviews": 500,
       "genres": [
         "Action",
@@ -41,28 +22,108 @@
         "Travel",
         "Shounen"
       ],
-      "next": "new ep every Sunday · 7:46 PM IST"
+      "next": "new ep Sundays · 5:30 PM IST"
     },
     {
-      "name": "The Ramparts of Ice Season 2",
-      "score": 84,
-      "fans": 47666,
+      "name": "Blue Box Season 2",
+      "score": 83,
+      "fans": 59698,
+      "reviews": 0,
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports"
+      ],
+      "ep": "episode 11 out of 12",
+      "url": "https://anilist.co/anime/189123",
+      "studio": "Electric Circus",
+      "tags": [
+        "Heterosexual",
+        "Primarily Teen Cast",
+        "Athletics"
+      ],
+      "next": "new ep Sundays · 1:00 PM IST"
+    },
+    {
+      "name": "Detective Conan",
+      "score": 82,
+      "fans": 82672,
+      "reviews": 500,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Mystery",
+        "Psychological"
+      ],
+      "ep": "episode 1225 out",
+      "url": "https://anilist.co/anime/235",
+      "studio": "TMS Entertainment",
+      "tags": [
+        "Detective",
+        "Crime",
+        "Age Regression"
+      ],
+      "next": "new ep Saturdays · 2:30 PM IST"
+    },
+    {
+      "name": "Dragon Ball Super: Beerus",
+      "score": 79,
+      "fans": 35960,
+      "reviews": 0,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "ep": "episode 11 out",
+      "url": "https://anilist.co/anime/206814",
+      "studio": "Toei Animation",
+      "tags": [
+        "Super Power",
+        "Martial Arts",
+        "Male Protagonist"
+      ],
+      "next": "new ep Sundays · 7:45 PM IST"
+    },
+    {
+      "name": "Holo no Graffiti",
+      "score": 78,
+      "fans": 15031,
+      "reviews": 0,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "ep": "episode 397 out",
+      "url": "https://anilist.co/anime/118123",
+      "studio": "Cover Corp",
+      "tags": [
+        "VTuber",
+        "Primarily Female Cast",
+        "Ensemble Cast"
+      ],
+      "next": "new ep Sundays · 2:30 PM IST"
+    },
+    {
+      "name": "Shin Chan",
+      "score": 78,
+      "fans": 20695,
       "reviews": 0,
       "genres": [
         "Comedy",
-        "Drama",
-        "Romance",
+        "Ecchi",
         "Slice of Life"
       ],
-      "ep": "episode 12 out of 13",
-      "url": "https://anilist.co/anime/213805",
-      "studio": "Studio KAI",
+      "ep": "episode 1367 out",
+      "url": "https://anilist.co/anime/966",
+      "studio": "Shin-Ei Animation",
       "tags": [
-        "School",
-        "Shoujo",
-        "Coming of Age"
+        "Episodic",
+        "Family Life",
+        "Male Protagonist"
       ],
-      "next": "new ep every Thursday · 8:26 PM IST"
+      "next": "new ep Saturdays · 1:00 PM IST"
     }
   ]
 }
