@@ -94,14 +94,17 @@ def draw(picks, week_label):
         # score bar
         out.append(f'<rect x="{x+14}" y="{y+73}" width="{cw-28}" height="6" rx="3" fill="#f7f0fd"/>')
         out.append(f'<rect x="{x+14}" y="{y+73}" width="{(cw-28)*p["score"]/100:.0f}" height="6" rx="3" fill="{L3}"/>')
-        rv = f"{p['reviews']:,} reviews" if p["reviews"] else "too new for reviews"
+        rv = f"{p['reviews']:,} reviews" if p["reviews"] else "no reviews yet"
         muted = MUTED if i else DARK  # grey is hard to read on the darker first card
         out.append(t(x + 14, y + 97, f"{p['fans']:,} fans · {rv}", 11, muted))
         out.append(t(x + 14, y + 113, p["ep"], 11, muted))
         out.append(f'<line x1="{x+14}" y1="{y+123}" x2="{x+cw-14}" y2="{y+123}" stroke="{STROKE}"/>')
         out.append(t(x + 14, y + 141, "🎬 " + clip(p.get("studio") or "studio unknown", 30), 11.5, TX, 600))
-        if p.get("tags"):
-            out.append(t(x + 14, y + 158, "✦ " + clip(", ".join(p["tags"]).lower(), 35), 11, DARK))
+        tags = list(p.get("tags") or [])
+        while len(tags) > 1 and len(", ".join(tags)) > 35:  # drop a tag rather than cut one mid-word
+            tags.pop()
+        if tags:
+            out.append(t(x + 14, y + 158, "✦ " + clip(", ".join(tags).lower(), 35), 11, DARK))
         out.append(t(x + 14, y + 175, "📅 " + p.get("next", "airing weekly"), 11, DARK))
         out.append("</g>")
     out.append(t(28, H - 17, "✧ top-rated anime airing right now, by AniList user scores · refreshed every Monday", 12, MUTED))
