@@ -1,11 +1,11 @@
 {
   "v": 3,
-  "week": "2026-W52",
+  "week": "2026-W53",
   "picks": [
     {
       "name": "ONE PIECE",
       "score": 87,
-      "fans": 780356,
+      "fans": 780625,
       "reviews": 500,
       "genres": [
         "Action",
@@ -25,29 +25,9 @@
       "next": "new ep Sundays · 5:30 PM IST"
     },
     {
-      "name": "Blue Box Season 2",
-      "score": 83,
-      "fans": 59698,
-      "reviews": 0,
-      "genres": [
-        "Romance",
-        "Slice of Life",
-        "Sports"
-      ],
-      "ep": "episode 11 out of 12",
-      "url": "https://anilist.co/anime/189123",
-      "studio": "Electric Circus",
-      "tags": [
-        "Heterosexual",
-        "Primarily Teen Cast",
-        "Athletics"
-      ],
-      "next": "new ep Sundays · 1:00 PM IST"
-    },
-    {
       "name": "Detective Conan",
-      "score": 82,
-      "fans": 82672,
+      "score": 81,
+      "fans": 82736,
       "reviews": 500,
       "genres": [
         "Adventure",
@@ -68,14 +48,14 @@
     {
       "name": "Dragon Ball Super: Beerus",
       "score": 79,
-      "fans": 35960,
+      "fans": 36027,
       "reviews": 0,
       "genres": [
         "Action",
         "Adventure",
         "Sci-Fi"
       ],
-      "ep": "episode 11 out",
+      "ep": "episode 12 out",
       "url": "https://anilist.co/anime/206814",
       "studio": "Toei Animation",
       "tags": [
@@ -88,14 +68,14 @@
     {
       "name": "Holo no Graffiti",
       "score": 78,
-      "fans": 15031,
+      "fans": 15035,
       "reviews": 0,
       "genres": [
         "Action",
         "Adventure",
         "Comedy"
       ],
-      "ep": "episode 397 out",
+      "ep": "episode 398 out",
       "url": "https://anilist.co/anime/118123",
       "studio": "Cover Corp",
       "tags": [
@@ -108,7 +88,7 @@
     {
       "name": "Shin Chan",
       "score": 78,
-      "fans": 20695,
+      "fans": 20700,
       "reviews": 0,
       "genres": [
         "Comedy",
@@ -124,6 +104,25 @@
         "Male Protagonist"
       ],
       "next": "new ep Saturdays · 1:00 PM IST"
+    },
+    {
+      "name": "Nia Liston: The Merciless Maiden",
+      "score": 73,
+      "fans": 39302,
+      "reviews": 0,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "ep": "episode 12 out of 25",
+      "url": "https://anilist.co/anime/206949",
+      "studio": "KONAMI animation",
+      "tags": [
+        "Female Protagonist",
+        "Martial Arts",
+        "Magic"
+      ],
+      "next": "new ep Tuesdays · 5:55 PM IST"
     }
   ]
 }
