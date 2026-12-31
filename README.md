@@ -176,7 +176,10 @@ but i still enjoy doing it ✧ <b>Accepted</b> just hits different after 6 Wrong
 </div>
 
 <div align="center">
-<img src="assets/fu-bugs.svg" width="100%" alt="FU bugs: a self-playing arcade game where a pixel cat clears nulls, duplicates, tiny files, schema drift and data skew out of a pipeline"/>
+<a href="https://alam0604.github.io/play-time/"><img src="assets/fu-bugs.svg" width="100%" alt="FU bugs: click to play the arcade game where a pixel cat clears nulls, duplicates, tiny files, schema drift and data skew out of a pipeline"/></a>
+
+[![play FU bugs](https://img.shields.io/badge/%E2%96%B6%20play%20FU%20bugs-12%20stages%2C%203%20bosses-C9A7EB?style=for-the-badge&labelColor=9B7BC7)](https://alam0604.github.io/play-time/)
+
 </div>
 
 
